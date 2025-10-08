@@ -1,0 +1,78 @@
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+}
+.nav-pills .nav-link {
+    color: darkgrey !important;
+    background-color: transparent !important;
+    text-transform: uppercase;
+}
+
+.nav-pills .nav-link:hover {
+    color: #72aec8 !important;
+}
+
+.nav-pills .nav-link.active {
+    color: #72aec8 !important;
+    background-color: transparent !important;
+}
+
+
+.navbar a{
+    color : darkgrey;
+    text-transform: uppercase;
+}
+
+.breadcrumb a{
+    color : black !important;
+    text-decoration: none;
+    font-size: 20px;
+
+}
+.breadcrumb a:hover{
+   color :#72aec8 !important;
+    text-decoration: 1px solid red underline;
+    text-underline-offset: 5px;
+}
+input[type="search"]{
+    background-image: url('images/search-icon.png');
+    background-repeat: no-repeat;
+    /* background-position: right 10px center; */
+    background-position: 1080px;
+    background-size: 25px;
+    padding: 10px;
+}
+.card .btn:hover{
+    background-color: #72aec8;
+    border: 2px solid #72aec8;
+   
+}
+.card .card-text{
+   color:#72aec8;
+   
+}
+.card .btn{
+    display: none;
+}
+.card:hover .btn{
+    display: block;
+}
+.btn1{
+    background-color: #72aec8;
+    color: white;
+    border: 2px solid #72aec8;
+    border-radius: 0%;
+}
+.btn1:hover{
+    background-color: #2b2f32;
+    color: white;
+    border: 2px solid #2b2f32;
+}
+.insta{
+    margin-top: 150px;
+    margin-left: -150px;
+    color: white;
+    /* display: none !important; */
+}
+
